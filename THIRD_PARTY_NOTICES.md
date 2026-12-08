@@ -47,3 +47,5 @@ depends on an option, is retried, kept in /data and confirmed by a read
 back; the mode and the filter reset are off by default and confirmed only
 by a read back; no calendar, adaptive trigger, notification or time
 synchronization.
+
+Dantherm and Pluggit and their logos are trademarks of their respective owners. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owners.

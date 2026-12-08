@@ -65,3 +65,5 @@ gi ci            # the whole CI locally (VM tooling)
 See [CLAUDE.md](CLAUDE.md) for the rules and [TODO.md](TODO.md) for the
 status and decisions. Licensed under the Apache License 2.0; ported logic is
 credited in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Dantherm and Pluggit and their logos are trademarks of their respective owners. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owners.

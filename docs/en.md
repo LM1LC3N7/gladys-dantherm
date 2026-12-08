@@ -177,3 +177,5 @@ only once an hour.
   reads it in the high byte: that reading is kept. The type is only shown.
 - Not yet: bypass, humidity and week program settings, alarm reset, fan
   speeds, operating hours.
+
+Dantherm and Pluggit and their logos are trademarks of their respective owners. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owners.

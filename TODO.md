@@ -131,3 +131,4 @@ up to date at the end of every milestone.
   up.
 - **Mode starts a stopped unit** only with the option on, never during a
   stop in flight.
+- 2026-12-08 — Logo: not found; https://www.dantherm.com/ unreachable (HTTP 522, also /en, /en-gb) so no terms or logo could be read; https://www.pluggit.com/ (header logo, imprint, AGB) names Pluggit GmbH but has no trademark or logo clause and a single brand logo would not represent both brands; holders not readable, so 'their respective owners'.

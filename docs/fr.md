@@ -195,4 +195,4 @@ par heure.
   remise à zéro des alarmes, vitesses des ventilateurs, heures de
   fonctionnement.
 
-Dantherm and Pluggit et leurs logos sont des marques de leurs titulaires. Cette intégration est non officielle, sans lien avec leurs titulaires ni approuvée par leurs titulaires.
+Dantherm et Pluggit et leurs logos sont des marques de leurs titulaires. Cette intégration est non officielle, sans lien avec leurs titulaires ni approuvée par leurs titulaires.
